@@ -16,10 +16,11 @@
     src: url(fonts/Migra-Extrabold.ttf);
 }
 
-body {
+body, html {
     font-family: 'Inter';
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
 }
 
 * {
@@ -44,13 +45,11 @@ body {
 .aside-child {
     text-align: center;
     position: relative;
-    
     display: flex;
     align-items: center;
     justify-content: center;
 
 }
-
 .aside-child:nth-child(1) {
     background: #E2FFDD;
 }
@@ -250,6 +249,9 @@ footer {
     body, html {
         overflow-x: hidden;
     }
+    .top-section {
+        height: 90vh;
+    }
     .top-section aside {
         top: 390px;
         left: -390px;
@@ -283,7 +285,7 @@ footer {
         text-align: center;
         position: relative;
         margin: 0 auto;
-        top: 280px;
+        top: 220px;
     }
     .memories main p{
         font-size: 24px;

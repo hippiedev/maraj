@@ -160,20 +160,24 @@ body {
 .galleryimage1 {
     width: 40%;
     height: 595px;
+    object-fit: cover;
 }
 .galleryimage2 {
     width: 60%;
     height: 755px;
+    object-fit: cover;
 }
 .galleryimage3 {
     width: 40%;
     height: calc(890px - 200px);
     position: relative;
     top: -160px;
+    object-fit: cover;
 }
 .galleryimage4 {
     width: 60%;
     height: 530px;
+    object-fit: cover;
 }
 .marvgallery {
     height: fit-content;
@@ -190,7 +194,7 @@ body {
 
 .marvgallery main {
     height: fit-content;
-    width: 85%;
+    width: 80%;
     margin: 0 auto;
     display: flex;
     flex-direction: row;
@@ -199,11 +203,12 @@ body {
 .marvimage1 {
     height: 992px;
     width: 50%;
-    
+    object-fit: cover;
 }
 .marvimage2 {
     height: 992px;
     width: 50%;
+    object-fit: cover;
 }
 .marvgallery .name {
     width: 10%;
@@ -289,8 +294,7 @@ footer {
         width: 80px;
     }
     .funkegallery div {
-        top: 662px;
-        left: -660px;
+        height: calc(287px + 250px + 350px);
     }
     .funkegallery div p {
         left: 0;
@@ -308,17 +312,18 @@ footer {
         height: 250px;
     }
     .galleryimage3 {
-        height: 300px;
+        height: 350px;
         top: 0;
         width: 50%;
     }
     .galleryimage4 {
-        height: 300px;
+        height: 350px;
         width: 50%;
     }
     .stay {
         padding: 100px 0px;
         padding-left: 80px;
+        margin-bottom: 100px;
     }
     .stay h1 {
         font-size: 48px;
@@ -328,11 +333,28 @@ footer {
         line-height: 29px;
         width: 80%;
     }
+    .marvimage1 {
+        height: 800px;
+    }
+    .marvimage2 {
+        height: 800px;
+    }
+    .blank {
+        width: 15%;
+    }
+    .marvgallery .name {
+        width: 15%;
+        font-size: 32px;
+    }
+    .marvgallery main {
+        width: 70%;
+    }
     footer {
         position: fixed;
         bottom: 0;
         width: 100%;
         z-index: 100;
+        clear: both;
     }
 }
 

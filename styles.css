@@ -308,11 +308,31 @@ footer {
         height: 250px;
     }
     .galleryimage3 {
-        height: 400px;
+        height: 300px;
         top: 0;
+        width: 50%;
     }
     .galleryimage4 {
         height: 300px;
+        width: 50%;
+    }
+    .stay {
+        padding: 100px 0px;
+        padding-left: 80px;
+    }
+    .stay h1 {
+        font-size: 48px;
+    }
+    .stay p {
+        font-size: 20px;
+        line-height: 29px;
+        width: 80%;
+    }
+    footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        z-index: 100;
     }
 }
 
